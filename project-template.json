@@ -1,0 +1,65 @@
+{
+  "project_name": "",
+  "project_type": "",
+  "created_at": "",
+  "last_updated": "",
+  
+  "roles": {
+    "enabled": true,
+    "list": []
+  },
+  
+  "tech_stack": {
+    "locked": true,
+    "framework": {
+      "name": "",
+      "version": "",
+      "locked": true
+    },
+    "database": {
+      "provider": "",
+      "client_location": "",
+      "locked": true,
+      "warning": "ASLA BAŞKA YER AÇMA! Tüm DB işlemleri buradan!"
+    },
+    "auth": {
+      "provider": "",
+      "config_location": "",
+      "locked": true
+    },
+    "styling": {
+      "framework": "",
+      "component_library": "",
+      "locked": true
+    },
+    "language": {
+      "primary": "TypeScript",
+      "strict_mode": true,
+      "locked": true
+    }
+  },
+  
+  "file_structure": {
+    "locked": true,
+    "base_directories": [],
+    "role_based_folders": true,
+    "deprecated_folder": "_deprecated"
+  },
+  
+  "version_control": {
+    "max_versions": 2,
+    "current_suffix": "",
+    "previous_suffix": ".previous",
+    "auto_backup_on_change": true
+  },
+  
+  "features": [],
+  
+  "rules": {
+    "no_duplicate_files": true,
+    "no_version_suffixes": ["v2", "v3", "new", "old", "final", "copy"],
+    "stay_in_project_folder": true,
+    "tech_stack_change_requires_approval": true,
+    "max_file_modifications": 3
+  }
+}

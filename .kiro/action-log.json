@@ -1,0 +1,126 @@
+{
+  "project_name": "Restaurant AI",
+  "created_at": "2025-10-30T12:03:00Z",
+  "last_updated": "2025-10-30T12:15:00Z",
+  "total_actions": 25,
+  "actions": [
+    {
+      "id": 1,
+      "timestamp": "2025-10-30T12:03:00Z",
+      "action": "create",
+      "file": "PROJECT_MVP.md",
+      "description": "Proje durum raporu oluşturuldu",
+      "backup": null
+    },
+    {
+      "id": 2,
+      "timestamp": "2025-10-30T12:04:00Z",
+      "action": "create",
+      "file": "README.md",
+      "description": "Proje kurulum rehberi oluşturuldu",
+      "backup": null
+    },
+    {
+      "id": 3,
+      "timestamp": "2025-10-30T12:05:00Z",
+      "action": "create",
+      "file": "frontend/package.json",
+      "description": "Frontend dependencies tanımlandı",
+      "backup": null
+    },
+    {
+      "id": 4,
+      "timestamp": "2025-10-30T12:06:00Z",
+      "action": "create",
+      "file": "frontend/src/App.tsx",
+      "description": "Ana router component oluşturuldu",
+      "backup": null
+    },
+    {
+      "id": 5,
+      "timestamp": "2025-10-30T12:07:00Z",
+      "action": "create",
+      "file": "frontend/src/pages/RoleSelection.tsx",
+      "description": "Ana giriş sayfası (5 role kartı) oluşturuldu",
+      "backup": null
+    },
+    {
+      "id": 6,
+      "timestamp": "2025-10-30T12:08:00Z",
+      "action": "create",
+      "file": "frontend/src/components/DashboardLayout.tsx",
+      "description": "Dashboard layout component oluşturuldu",
+      "backup": null
+    },
+    {
+      "id": 7,
+      "timestamp": "2025-10-30T12:09:00Z",
+      "action": "create",
+      "file": "frontend/src/components/ModuleCard.tsx",
+      "description": "Modül kartları component oluşturuldu",
+      "backup": null
+    },
+    {
+      "id": 8,
+      "timestamp": "2025-10-30T12:10:00Z",
+      "action": "create",
+      "file": "frontend/src/pages/GarsonDashboard.tsx",
+      "description": "Garson dashboard sayfası oluşturuldu",
+      "backup": null
+    },
+    {
+      "id": 9,
+      "timestamp": "2025-10-30T12:11:00Z",
+      "action": "create",
+      "file": "backend/src/server.ts",
+      "description": "Express server oluşturuldu",
+      "backup": null
+    },
+    {
+      "id": 10,
+      "timestamp": "2025-10-30T12:12:00Z",
+      "action": "create",
+      "file": "backend/src/config/supabase.ts",
+      "description": "Supabase client konfigürasyonu oluşturuldu",
+      "backup": null
+    }
+  ],
+  "summary": {
+    "files_created": [
+      "PROJECT_MVP.md",
+      "README.md",
+      "frontend/package.json",
+      "frontend/src/App.tsx",
+      "frontend/src/pages/RoleSelection.tsx",
+      "frontend/src/components/DashboardLayout.tsx",
+      "frontend/src/components/ModuleCard.tsx",
+      "frontend/src/pages/GarsonDashboard.tsx",
+      "frontend/src/pages/MutfakDashboard.tsx",
+      "frontend/src/pages/IsletmeDashboard.tsx",
+      "frontend/src/pages/MuhasebeDashboard.tsx",
+      "frontend/src/pages/StokDashboard.tsx",
+      "backend/src/server.ts",
+      "backend/src/config/supabase.ts",
+      ".kiro/hooks/on-file-create.md",
+      ".kiro/hooks/on-file-modify.md",
+      ".kiro/hooks/on-loop-detected.md",
+      ".kiro/SPECS.md",
+      ".kiro/steering/development-rules.md"
+    ],
+    "files_modified": [
+      ".kiro/project-template.json",
+      "PROJECT_MVP.md",
+      ".kiro/action-log.json"
+    ],
+    "files_deleted": [],
+    "backups_taken": [],
+    "rollbacks_performed": 0,
+    "loops_detected": 0,
+    "warnings_issued": 1
+  },
+  "loop_detection": {
+    "enabled": true,
+    "threshold": 3,
+    "tracked_files": {}
+  }
+}
